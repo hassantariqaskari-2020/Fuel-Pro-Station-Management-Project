@@ -1,2 +1,7 @@
-# Fuel-Pro-Station-Management-Project
-This my first which is project  about to fuel station .In this project , an owner and user enter by their position/rank to hold their their responsibilities. Owner have authority to add stock and change prices. Owner can change or update prices. Owner can add staff and remove also. Owner have a authority to see his whole management in his station 
+FUELPRO STATION MANAGEMENT PROJECT
+<br>
+THIS IS BASICALLY LIKE A SOFTWARE WHICH HELPS IN REAL LIFE PROBLEM LIKE A ON FUEL PUMP.
+WHERE A OWNER HAS FULL CONTROL TO SEE DETAILS OF IT'S FUEL STATION AND HE HAVE THE AUTHORITY TO CHANGE ANY THINGS DETAILS LIKE
+HE CAN UPDATE AND CHANGE OR SET PRICE AND SEE DAILY BASIS RECORDS .
+HE CAN ADD STAFF AND ASSIGN THEM TO DUTIES.
+HE HAVE THE FULL CONTROL OF FUEL STATION. 
